@@ -58,7 +58,7 @@ def main():
     t1.join() # blocks the main thread until this one is done
     t2.join()
 
-    print(f"[main] thread is now done. final state: {shared}"
+    print(f"[main] thread is now done. final state: {shared}")
 
     
 
